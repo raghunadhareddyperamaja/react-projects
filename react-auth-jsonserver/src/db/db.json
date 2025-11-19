@@ -1,0 +1,126 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "fullName": "Anil C",
+      "email": "anil@example.com",
+      "password": "anil123"
+    },
+    {
+      "id": "2",
+      "fullName": "Anil Reddy",
+      "email": "anilreddy@example.com",
+      "password": "anilreddy123"
+    },
+    {
+      "id": "3",
+      "fullName": "Aparna V",
+      "email": "aparna@example.com",
+      "password": "aparna123"
+    },
+    {
+      "id": "4",
+      "fullName": "Avinash Kumar",
+      "email": "avinash@example.com",
+      "password": "avinash123"
+    },
+    {
+      "id": "5",
+      "fullName": "Bhaskar Chaitanya",
+      "email": "chaitanya@example.com",
+      "password": "chaitanya123"
+    },
+    {
+      "id": "6",
+      "fullName": "Navaneeth Reddy",
+      "email": "navaneethreddy@example.com",
+      "password": "navaneethreddy123"
+    },
+    {
+      "id": "7",
+      "fullName": "Pavan Kumar",
+      "email": "pavankumar@example.com",
+      "password": "pavankumar123"
+    },
+    {
+      "id": "8",
+      "fullName": "RAGHUNADHA REDDY",
+      "email": "raghunadhreddy@example.com",
+      "password": "1234567890"
+    },
+    {
+      "id": "9",
+      "fullName": "Rakesh Gummadi",
+      "email": "rakeshgummadi@example.com",
+      "password": "rakeshgummadi123"
+    },
+    {
+      "id": "10",
+      "fullName": "Sai kiran",
+      "email": "saikiran@example.com",
+      "password": "saikiran123"
+    },
+    {
+      "id": "11",
+      "fullName": "Shireesha Konnoju",
+      "email": "shireeshakonnoju@example.com",
+      "password": "shireeshakonnoju123"
+    },
+    {
+      "id": "12",
+      "fullName": "Srinivas Medeboina",
+      "email": "srinivasmedeboina@example.com",
+      "password": "123456"
+    },
+    {
+      "id": "13",
+      "fullName": "SaiMurali Lakkaraju",
+      "email": "saimuralilakkaraju@example.com",
+      "password": "saimurali123"
+    },
+    {
+      "id": "18",
+      "fullName": "Dharma Kuru",
+      "email": "dharmakuru@example.com",
+      "password": "dharmakuru123"
+    },
+    {
+      "id": 19,
+      "fullName": "Bhima Kuru",
+      "email": "bhimakuru@example.com",
+      "password": "bhimakuru123"
+    }
+  ],
+  "admin": [
+    {
+      "id": "14",
+      "fullName": "Raghu Ram",
+      "email": "raghuram@example.com",
+      "password": "raghuram123"
+    },
+    {
+      "id": "15",
+      "fullName": "Ram Lakshman",
+      "email": "ramlakshman@example.com",
+      "password": "ramlakshman123"
+    },
+    {
+      "id": "16",
+      "fullName": "Ram Bharath",
+      "email": "rambharath@example.com",
+      "password": "rambharath123"
+    },
+    {
+      "id": "17",
+      "fullName": "Ram Sathrugn",
+      "email": "ramsathrugn@example.com",
+      "password": "ramsathrugn123"
+    },
+    {
+      "id": 20,
+      "fullName": "Sitha Ram",
+      "email": "sitharam@example.com",
+      "password": "sitharam123"
+    }
+  ]
+}
